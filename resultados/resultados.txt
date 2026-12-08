@@ -1,0 +1,4 @@
+Abordagem    Substituidas Chars_original Chars_abreviado  Poupanca%
+contracao            6809         112419          91994     18.17%
+truncagem            7574         112419          88120     21.61%
+metodo3              6572         112419          86553     23.01%
